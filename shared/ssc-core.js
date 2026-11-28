@@ -45,6 +45,10 @@
     fg:      { name: "Figma",       letter: "Fg", uz: "Figma" },
     fj:      { name: "FigJam",      letter: "Fj", uz: "FigJam" },
     figma:   { name: "Figma + FigJam", letter: "F", uz: "Integratsiya" },
+    cv:      { name: "Canva",          letter: "Cv", uz: "Canva" },
+    cp:      { name: "CapCut",         letter: "Cp", uz: "CapCut" },
+    cpm:     { name: "CapCut (mobil)", letter: "Cp", uz: "CapCut mobil" },
+    smm:     { name: "SMM: Canva + CapCut", letter: "S", uz: "Integratsiya" },
   };
   SS.lesson = n => C.lessons.find(l => l.n === +n);
   SS.week = w => C.weeks.find(x => x.week === +w);
@@ -179,9 +183,11 @@
     { id: "review",  ico: "🧠", uz: "Xotira",         en: "Memory",     d: "Takrorlashda 50 ta javob",       test: s => (s.reviewCount || 0) >= 50 },
   ];
   // one "master" badge per app, from the weeks of the loaded course
-  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨", "1c": "🧾", fg: "🎨", fj: "🗂️" };
+  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨", "1c": "🧾", fg: "🎨", fj: "🗂️", cv: "🖌️", cp: "✂️" };
+  // apps that count toward another app's badge (CapCut mobile → CapCut); a course can add more with "alias"
+  const ALIAS = Object.assign({ cpm: "cp" }, C.alias || {});
   const byApp = {};
-  C.lessons.forEach(l => { if (APP_ICO[l.app]) (byApp[l.app] = byApp[l.app] || []).push(l.n); });
+  C.lessons.forEach(l => { const a = ALIAS[l.app] || l.app; if (APP_ICO[a]) (byApp[a] = byApp[a] || []).push(l.n); });
   Object.keys(byApp).forEach(app => {
     const ns = byApp[app], nm = SS.APPS[app].name, rng = ns[0] + "–" + ns[ns.length - 1];
     SS.BADGES.splice(SS.BADGES.length - 2, 0, { id: app, ico: APP_ICO[app], uz: nm + " ustasi", en: nm + " master", d: nm + " darslarini (" + rng + ") tugating", test: () => ns.every(SS.lessonDone) });
@@ -250,7 +256,16 @@
     const toks = (body.match(/(=[A-Z]+\([^)]*\)|Ctrl(?:\s*\+\s*\w+)+|[A-ZА-ЯЁ][\wА-яЁё.*]*(?:\s+(?:\d+|[A-ZА-ЯЁ][\wА-яЁё.*]*))*|\d[\d\s.,:%]*)/g) || []).map(norm).filter(t => t.length > 1);
     return toks.length > 0 && toks.every(t => g.includes(t));
   };
-  SS.orderRight = (given, key) => norm(given).replace(/[^a-z]/g, "") === norm(key).replace(/[^a-z]/g, "");
+  // order answers are letter lists ("C, D, B, E, A"); with the steps given, two steps with the same text
+  // (e.g. "Ctrl + B" twice) are interchangeable, so the order is compared by step text
+  SS.orderRight = (given, key, steps) => {
+    const lt = s => norm(s).replace(/[^a-z]/g, "").split("");
+    const g = lt(given), k = lt(key);
+    if (g.join("") === k.join("")) return true;
+    if (!steps || g.length !== k.length) return false;
+    const txt = {}; steps.forEach(st => { txt[String(st.letter).toLowerCase()] = norm(st.text); });
+    return g.every((l, i) => txt[l] != null && txt[l] === txt[k[i]]);
+  };
 
   /* ---------- UI bits ---------- */
   let toastT;

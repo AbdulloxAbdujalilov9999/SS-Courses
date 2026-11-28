@@ -6,6 +6,7 @@ usage:
   python3 tools/import.py "<path>/materials-adobe" . --course adobe --webp
   python3 tools/import.py "<path>/materials-1c" . --course 1c --webp
   python3 tools/import.py "<path>/materials-figma" . --course figma --webp
+  python3 tools/import.py "<path>/materials-canva-capcut" . --course smm --webp
 
 From the materials folder (the layout the materials build writes):
   6 - Data for SS-Courses/course.json   -> <data>/course.js   (window.SSC = {...})
@@ -24,6 +25,7 @@ COURSES = {
     "adobe": {"data": "data/adobe", "files": "materials-adobe"},
     "1c": {"data": "data/1c", "files": "materials-1c"},
     "figma": {"data": "data/figma", "files": "materials-figma"},
+    "smm": {"data": "data/smm", "files": "materials-smm"},
 }
 FOLDERS = ["1 - Lessons", "2 - Homeworks", "3 - Answers", "4 - Checks", "5 - Practice files", "7 - Projects"]
 DATA = "6 - Data for SS-Courses"

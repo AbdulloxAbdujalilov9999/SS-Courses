@@ -61,6 +61,20 @@ window.SSC_COURSES = [
     color: "#A259FF",
     hero: "linear-gradient(135deg,#F24E1E 0%,#A259FF 55%,#1ABCFE 100%)",
   },
+  {
+    id: "smm",
+    data: "data/smm/course.js",
+    base: "data/smm/",
+    files: "materials-smm/",
+    title: "Canva + CapCut: SMM Content",
+    titleUz: "Canva + CapCut: SMM kontent noldan ustagacha",
+    titleEn: "Canva + CapCut: SMM content from zero to expert",
+    blurbUz: "12 hafta, 36 dars: Canva’da post, karusel, Stories va brend; CapCut’da Reels, ovoz, rang, trend va AI; kontent reja va yakuniy kampaniya. Har bir koʻnikma rasmli qadamlar bilan.",
+    blurbEn: "12 weeks, 36 lessons: posts, carousels, Stories and branding in Canva; Reels, sound, colour, trends and AI in CapCut; a content plan and a final campaign. Every skill shown step by step with screenshots.",
+    apps: ["cv", "cp", "smm"],
+    color: "#7D2AE8",
+    hero: "linear-gradient(135deg,#00C4CC 0%,#7D2AE8 55%,#111111 100%)",
+  },
 ];
 (function(){
   var list = window.SSC_COURSES, id = null;

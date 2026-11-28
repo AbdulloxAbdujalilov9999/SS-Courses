@@ -156,7 +156,7 @@
       if (override[n]) return true;
       switch (ex.type){
         case "choose": case "match": case "truefalse": return v === it.answer;
-        case "order": return SS.orderRight(v || SS.$$("li", SS.$(`.item[data-n="${n}"]`, root)).map(li => li.dataset.l).join(","), it.answer);
+        case "order": return SS.orderRight(v || SS.$$("li", SS.$(`.item[data-n="${n}"]`, root)).map(li => li.dataset.l).join(","), it.answer, it.steps);
         case "gap": case "label": return SS.isRight(v, it.answer) || SS.isRoughlyRight(v, it.answer);
         case "fix": return SS.isRoughlyRight(v, it.answer);
       }
