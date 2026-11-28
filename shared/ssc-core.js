@@ -42,6 +42,9 @@
     ae:      { name: "After Effects",  letter: "Ae", uz: "After Effects" },
     adobe:   { name: "Adobe: hammasi", letter: "Cc", uz: "Integratsiya" },
     "1c":    { name: "1C: Buxgalteriya", letter: "1C", uz: "1C" },
+    fg:      { name: "Figma",       letter: "Fg", uz: "Figma" },
+    fj:      { name: "FigJam",      letter: "Fj", uz: "FigJam" },
+    figma:   { name: "Figma + FigJam", letter: "F", uz: "Integratsiya" },
   };
   SS.lesson = n => C.lessons.find(l => l.n === +n);
   SS.week = w => C.weeks.find(x => x.week === +w);
@@ -176,7 +179,7 @@
     { id: "review",  ico: "🧠", uz: "Xotira",         en: "Memory",     d: "Takrorlashda 50 ta javob",       test: s => (s.reviewCount || 0) >= 50 },
   ];
   // one "master" badge per app, from the weeks of the loaded course
-  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨", "1c": "🧾" };
+  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨", "1c": "🧾", fg: "🎨", fj: "🗂️" };
   const byApp = {};
   C.lessons.forEach(l => { if (APP_ICO[l.app]) (byApp[l.app] = byApp[l.app] || []).push(l.n); });
   Object.keys(byApp).forEach(app => {

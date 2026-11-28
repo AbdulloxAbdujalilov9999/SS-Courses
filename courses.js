@@ -47,6 +47,20 @@ window.SSC_COURSES = [
     // the program's menus are in Russian: terms are Russian, read aloud in Russian
     term: { code: "RU", uz: "ruscha", en: "Russian", say: "ru-RU", menus: "ruscha", menusEn: "Russian" },
   },
+  {
+    id: "figma",
+    data: "data/figma/course.js",
+    base: "data/figma/",
+    files: "materials-figma/",
+    title: "Figma UI/UX Design",
+    titleUz: "Figma: UI/UX dizayn noldan ustagacha",
+    titleEn: "Figma: UI/UX design from zero to expert",
+    blurbUz: "12 hafta, 36 dars: Figma va FigJam. Auto layout, komponentlar, oʻzgaruvchilar va dizayn tizimi, UX tadqiqot, prototiplash, test va developerga topshirish. Har bir koʻnikma rasmli qadamlar bilan.",
+    blurbEn: "12 weeks, 36 lessons: Figma and FigJam. Auto layout, components, variables and design systems, UX research, prototyping, testing and developer handoff. Every skill shown step by step with screenshots.",
+    apps: ["fg", "fj"],
+    color: "#A259FF",
+    hero: "linear-gradient(135deg,#F24E1E 0%,#A259FF 55%,#1ABCFE 100%)",
+  },
 ];
 (function(){
   var list = window.SSC_COURSES, id = null;

@@ -1,14 +1,15 @@
 # SS-Courses — Software Squad courses
 
-**Software Squad**'s course platform, with three courses that each take a student from beginner to almost expert in
+**Software Squad**'s course platform, with four courses that each take a student from beginner to almost expert in
 12 weeks (36 lessons, 12 checks including the final exam, 4 portfolio projects):
 
 - **MS Office Mastery**: Word, Excel, PowerPoint, Outlook and Teams
 - **Adobe Creative Mastery**: Photoshop, Illustrator, Premiere Pro and After Effects
 - **1C: Buxgalteriya**: accounting in 1C (cash, bank, purchases, sales, warehouse, fixed assets, payroll, production,
   month and year close). Its terms are the program's Russian menu names, read aloud in Russian.
+- **Figma UI/UX Design**: Figma and FigJam, from the first frame to design systems, prototyping, testing and handoff
 
-Students pick a course under **Kurslar** (or open the site with `?course=adobe` / `?course=1c`). Each course keeps its own progress. Built like speakup-v1: one static
+Students pick a course under **Kurslar** (or open the site with `?course=adobe`, `?course=1c` or `?course=figma`). Each course keeps its own progress. Built like speakup-v1: one static
 site, no build step, the same Firebase accounts, Uzbek interface with an English switch, light/dark theme, installable on a phone.
 
 ## What's inside
@@ -63,6 +64,7 @@ Only the chosen course's data file is loaded.
 | office | `data/course.js`, `data/images/` | `materials/` |
 | adobe | `data/adobe/course.js`, `data/adobe/images/` (WebP) | `materials-adobe/` |
 | 1c | `data/1c/course.js`, `data/1c/images/` (WebP) | `materials-1c/` |
+| figma | `data/figma/course.js`, `data/figma/images/` (WebP) | `materials-figma/` |
 
 ## Update the content
 
@@ -73,6 +75,7 @@ answers, checks, practice files and projects). To bring a new version in:
 python3 tools/import.py "<path>/materials" .                                  # MS Office Mastery
 python3 tools/import.py "<path>/materials-adobe" . --course adobe --webp      # Adobe Creative Mastery
 python3 tools/import.py "<path>/materials-1c" . --course 1c --webp            # 1C: Buxgalteriya
+python3 tools/import.py "<path>/materials-figma" . --course figma --webp      # Figma UI/UX Design
 ```
 
 It writes `data/course.js`, copies the screenshots to `data/images/` and the files to `materials/`, and lists anything missing.

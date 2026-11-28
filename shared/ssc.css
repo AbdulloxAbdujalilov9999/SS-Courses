@@ -38,7 +38,7 @@
   --font-mono:'IBM Plex Mono','Consolas',monospace;
 
   --word:#2B579A; --excel:#217346; --ppt:#B7472A; --outlook:#0F6CBD; --teams:#5B5FC7; --office:#D83B01;
-  --ps:#0C6CB8; --ai:#C46A00; --pr:#6B5BD6; --ae:#8A4FD8; --adobe:#D7261E; --1c:#C98A00;
+  --ps:#0C6CB8; --ai:#C46A00; --pr:#6B5BD6; --ae:#8A4FD8; --adobe:#D7261E; --1c:#C98A00; --fg:#8B3FE8; --fj:#C77700; --figma:#E0461A;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
@@ -47,7 +47,7 @@
     --accent:#AEB5FF; --accent-ink:#0B1030; --accent-soft:#252D6B;
     --ok:#4CC38A; --ok-soft:#173D33; --bad:#FF8F7E; --bad-soft:#4A2228; --warn:#F2C26B; --warn-soft:#45391F;
     --header-bg:#070A22; --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
-    --word:#6E9BE0; --excel:#4FB982; --ppt:#F08A6B; --outlook:#56A8F0; --teams:#9A9EF5; --office:#FF8A4C; --ps:#4FB4FF; --ai:#FFAA3B; --pr:#A99CFF; --ae:#C79BFF; --adobe:#FF6B5E; --1c:#FFC93C;
+    --word:#6E9BE0; --excel:#4FB982; --ppt:#F08A6B; --outlook:#56A8F0; --teams:#9A9EF5; --office:#FF8A4C; --ps:#4FB4FF; --ai:#FFAA3B; --pr:#A99CFF; --ae:#C79BFF; --adobe:#FF6B5E; --1c:#FFC93C; --fg:#C49BFF; --fj:#FFB547; --figma:#FF7F5C;
   }
 }
 :root[data-theme="dark"]{
@@ -56,7 +56,7 @@
   --accent:#AEB5FF; --accent-ink:#0B1030; --accent-soft:#252D6B;
   --ok:#4CC38A; --ok-soft:#173D33; --bad:#FF8F7E; --bad-soft:#4A2228; --warn:#F2C26B; --warn-soft:#45391F;
   --header-bg:#070A22; --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
-  --word:#6E9BE0; --excel:#4FB982; --ppt:#F08A6B; --outlook:#56A8F0; --teams:#9A9EF5; --office:#FF8A4C; --ps:#4FB4FF; --ai:#FFAA3B; --pr:#A99CFF; --ae:#C79BFF; --adobe:#FF6B5E; --1c:#FFC93C;
+  --word:#6E9BE0; --excel:#4FB982; --ppt:#F08A6B; --outlook:#56A8F0; --teams:#9A9EF5; --office:#FF8A4C; --ps:#4FB4FF; --ai:#FFAA3B; --pr:#A99CFF; --ae:#C79BFF; --adobe:#FF6B5E; --1c:#FFC93C; --fg:#C49BFF; --fj:#FFB547; --figma:#FF7F5C;
 }
 
 *{box-sizing:border-box}
@@ -140,7 +140,7 @@ a.card:hover{transform:translateY(-2px);border-color:var(--accent)}
 
 .app-word{--app:var(--word)} .app-excel{--app:var(--excel)} .app-ppt{--app:var(--ppt)}
 .app-outlook{--app:var(--outlook)} .app-teams{--app:var(--teams)} .app-office{--app:var(--office)}
-.app-ps{--app:var(--ps)} .app-ai{--app:var(--ai)} .app-pr{--app:var(--pr)} .app-ae{--app:var(--ae)} .app-adobe{--app:var(--adobe)} .app-\31 c{--app:var(--1c)}
+.app-ps{--app:var(--ps)} .app-ai{--app:var(--ai)} .app-pr{--app:var(--pr)} .app-ae{--app:var(--ae)} .app-adobe{--app:var(--adobe)} .app-\31 c{--app:var(--1c)} .app-fg{--app:var(--fg)} .app-fj{--app:var(--fj)} .app-figma{--app:var(--figma)}
 .app-logo{font-size:16px;letter-spacing:-.02em}
 .course-card{border-top:5px solid var(--cc)}
 .course-card.on{outline:2px solid var(--cc)}
