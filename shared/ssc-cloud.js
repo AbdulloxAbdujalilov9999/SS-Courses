@@ -4,7 +4,7 @@
  * (shared/firebase-config.js is a copy). SS-Courses keeps its own data under /ssc:
  *   ssc/progress/{uid}/{course}   the student's progress in one course (the SS.state object from ssc-core.js) + name, email
  *   ssc/grades/{uid}/{course}     marks only staff give: {proj: {p: 0-100}, prac: {k: 0-40}, task: {n: 0-10}, note}
- * {course} is the course id from courses.js ("office", "adobe"), since lesson numbers restart in every course.
+ * {course} is the course id from courses.js ("office", "adobe", "1c"), since lesson numbers restart in every course.
  * Access rules: firebase/ssc-rules.json (merge into SpeakUp's database.rules.json, "ssc" node).
  *
  * Exposes SS.cloud: {available, user, profile, isStaff, myGrades, google(), email(), reset(), signOut(),

@@ -305,7 +305,7 @@
         const draw = () => {
           const [en, uz] = l.terms[order[i]];
           body.innerHTML = `<div class="flash">
-            <div class="row" style="justify-content:center;margin-bottom:10px"><div class="seg"><button data-d="en" class="${dir === "en" ? "on" : ""}">EN → UZ</button><button data-d="uz" class="${dir === "uz" ? "on" : ""}">UZ → EN</button></div><button class="btn btn-ghost btn-sm" data-shuffle>🔀</button></div>
+            <div class="row" style="justify-content:center;margin-bottom:10px"><div class="seg"><button data-d="en" class="${dir === "en" ? "on" : ""}">${SS.TERM.code} → UZ</button><button data-d="uz" class="${dir === "uz" ? "on" : ""}">UZ → ${SS.TERM.code}</button></div><button class="btn btn-ghost btn-sm" data-shuffle>🔀</button></div>
             <div class="flash-card" id="fc"><div class="flash-inner"><div class="flash-face">${dir === "en" ? esc(en) : md(uz)}</div><div class="flash-face back">${dir === "en" ? md(uz) : esc(en)}</div></div></div>
             <div class="row" style="justify-content:center"><button class="btn" data-nav="-1">←</button><span class="muted">${i + 1} / ${order.length}</span><button class="btn" data-nav="1">→</button><button class="btn btn-ghost" data-say="${esc(en)}">🔊</button></div>
             <p class="small muted" style="margin-top:8px">${L("Kartani bosing – orqasi ochiladi", "Tap the card to flip it")}</p></div>`;
@@ -317,7 +317,7 @@
         draw();
       },
       quiz(){
-        body.innerHTML = `<div class="card flat"><p class="muted">${L("Oʻzbekcha maʼnosiga qarab inglizcha atamani yozing.", "Write the English term for each Uzbek meaning.")}</p>
+        body.innerHTML = `<div class="card flat"><p class="muted">${L(`Oʻzbekcha maʼnosiga qarab ${SS.TERM.uz} atamani yozing.`, `Write the ${SS.TERM.en} term for each Uzbek meaning.`)}</p>
           ${l.termQuiz.map(q => `<div class="item"><div class="q"><span class="n">${q.n}.</span><span style="flex:1">${md(q.q)}</span><input class="inp" data-n="${q.n}" autocomplete="off" spellcheck="false"></div><div class="fb"></div></div>`).join("")}
           <div class="ex-actions"><button class="btn btn-accent" id="tqCheck">${L("Tekshirish", "Check")}</button><span class="score"></span></div></div>`;
         SS.$("#tqCheck").onclick = () => {

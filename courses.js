@@ -31,6 +31,22 @@ window.SSC_COURSES = [
     color: "#FA0F00",
     hero: "linear-gradient(135deg,#E3261E 0%,#7A1430 55%,#0B1030 100%)",
   },
+  {
+    id: "1c",
+    data: "data/1c/course.js",
+    base: "data/1c/",
+    files: "materials-1c/",
+    title: "1C: Buxgalteriya",
+    titleUz: "1C: Buxgalteriya noldan ustagacha",
+    titleEn: "1C: Accounting from zero to expert",
+    blurbUz: "12 hafta, 36 dars: buxgalteriya asoslari, kassa va bank, xarid va sotuv, ombor, asosiy vositalar, ish haqi, ishlab chiqarish, oy va yil yopilishi. Har bir hujjat rasmli qadamlar bilan.",
+    blurbEn: "12 weeks, 36 lessons: accounting basics, cash and bank, purchases and sales, warehouse, fixed assets, payroll, production, month and year close. Every document shown step by step with screenshots.",
+    apps: ["1c"],
+    color: "#E8A500",
+    hero: "linear-gradient(135deg,#F2B705 0%,#C0392B 60%,#3A1010 100%)",
+    // the program's menus are in Russian: terms are Russian, read aloud in Russian
+    term: { code: "RU", uz: "ruscha", en: "Russian", say: "ru-RU", menus: "ruscha", menusEn: "Russian" },
+  },
 ];
 (function(){
   var list = window.SSC_COURSES, id = null;

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="shared/ssc.css?v=2">
+<link rel="stylesheet" href="shared/ssc.css?v=3">
 <script>
   try{
     var s = JSON.parse(localStorage.getItem("ssc_settings") || "{}") || {};
@@ -41,19 +41,19 @@
 <div id="modalRoot"></div>
 
 <script src="vendor/pdf.min.js"></script>
-<script src="courses.js?v=2"></script>
-<script src="shared/ssc-core.js?v=2"></script>
-<script src="shared/ssc-practice.js?v=2"></script>
-<script src="shared/ssc-present.js?v=2"></script>
-<script src="app.js?v=2"></script>
-<script src="shared/ssc-pages.js?v=2"></script>
-<script src="shared/ssc-dashboard.js?v=2"></script>
+<script src="courses.js?v=3"></script>
+<script src="shared/ssc-core.js?v=3"></script>
+<script src="shared/ssc-practice.js?v=3"></script>
+<script src="shared/ssc-present.js?v=3"></script>
+<script src="app.js?v=3"></script>
+<script src="shared/ssc-pages.js?v=3"></script>
+<script src="shared/ssc-dashboard.js?v=3"></script>
 <script>
   document.getElementById("brandSub").textContent = "SOFTWARE SQUAD · " + SSC.title.toUpperCase();
   SS.start();
   // accounts are optional: if Firebase can't load (offline, blocked), the site keeps working on this device
   setTimeout(function(){ if (!SS.cloud){ SS.cloud = { available: false, isStaff: false }; SS.refreshAcct && SS.refreshAcct(); } }, 8000);
 </script>
-<script type="module" src="shared/ssc-cloud.js?v=2"></script>
+<script type="module" src="shared/ssc-cloud.js?v=3"></script>
 </body>
 </html>

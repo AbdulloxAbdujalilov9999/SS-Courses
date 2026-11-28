@@ -27,6 +27,8 @@
   SS.ext = p => { const m = /\.([a-z0-9]+)$/i.exec(p || ""); return m ? m[1].toLowerCase() : ""; };
   SS.fname = p => String(p || "").split("/").pop();
 
+  // the language of the lesson terms (the program's own menu names): English unless the course says otherwise
+  SS.TERM = Object.assign({ code: "EN", uz: "inglizcha", en: "English", say: "en-US", menus: "inglizcha", menusEn: "English" }, (window.SSC_COURSE || {}).term || {});
   SS.APPS = {
     word:    { name: "Word",       letter: "W", uz: "Word" },
     excel:   { name: "Excel",      letter: "X", uz: "Excel" },
@@ -39,6 +41,7 @@
     pr:      { name: "Premiere Pro",   letter: "Pr", uz: "Premiere Pro" },
     ae:      { name: "After Effects",  letter: "Ae", uz: "After Effects" },
     adobe:   { name: "Adobe: hammasi", letter: "Cc", uz: "Integratsiya" },
+    "1c":    { name: "1C: Buxgalteriya", letter: "1C", uz: "1C" },
   };
   SS.lesson = n => C.lessons.find(l => l.n === +n);
   SS.week = w => C.weeks.find(x => x.week === +w);
@@ -173,7 +176,7 @@
     { id: "review",  ico: "🧠", uz: "Xotira",         en: "Memory",     d: "Takrorlashda 50 ta javob",       test: s => (s.reviewCount || 0) >= 50 },
   ];
   // one "master" badge per app, from the weeks of the loaded course
-  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨" };
+  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨", "1c": "🧾" };
   const byApp = {};
   C.lessons.forEach(l => { if (APP_ICO[l.app]) (byApp[l.app] = byApp[l.app] || []).push(l.n); });
   Object.keys(byApp).forEach(app => {
@@ -241,7 +244,7 @@
     if (core && norm(core) === g) return true;
     // in a full sentence the capitalised first word ("Unga …") is just grammar, not a UI name
     const body = (/\.$/.test(core) && core.split(" ").length >= 4) ? core.replace(/^\S+\s/, "") : core;
-    const toks = (body.match(/(=[A-Z]+\([^)]*\)|Ctrl(?:\s*\+\s*\w+)+|[A-Z][\w.*]*(?:\s+(?:\d+|[A-Z][\w.*]*))*|\d[\d\s.,:%]*)/g) || []).map(norm).filter(t => t.length > 1);
+    const toks = (body.match(/(=[A-Z]+\([^)]*\)|Ctrl(?:\s*\+\s*\w+)+|[A-ZА-ЯЁ][\wА-яЁё.*]*(?:\s+(?:\d+|[A-ZА-ЯЁ][\wА-яЁё.*]*))*|\d[\d\s.,:%]*)/g) || []).map(norm).filter(t => t.length > 1);
     return toks.length > 0 && toks.every(t => g.includes(t));
   };
   SS.orderRight = (given, key) => norm(given).replace(/[^a-z]/g, "") === norm(key).replace(/[^a-z]/g, "");
@@ -284,7 +287,7 @@
     try {
       if (!("speechSynthesis" in window)) return;
       speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(SS.plain(text)); u.lang = "en-US"; u.rate = .92;
+      const u = new SpeechSynthesisUtterance(SS.plain(text)); u.lang = SS.TERM.say; u.rate = .92;
       speechSynthesis.speak(u);
     } catch (e) {}
   };
