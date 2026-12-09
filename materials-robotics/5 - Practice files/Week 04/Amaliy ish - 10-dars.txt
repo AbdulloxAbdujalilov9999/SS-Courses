@@ -1,0 +1,21 @@
+10-dars: «Birinchi chiroq» – yigʻish jadvali
+(Tinkercad’ga fayl yuklanmaydi: sxemani shu jadval boʻyicha yigʻing.)
+
+Detal              Qiymati                  Qayerga
+Breadboard Small   –                        ishchi maydon oʻrtasiga
+9V Battery         9 V                      platadan oʻng tomonga, uchlari plataga qarab
+Resistor           470 Ω (boshida 1 kΩ)     c12 – c16
+LED                Red                      anod (egilgan oyoq) e12, katod e11
+
+Sim   Rang    Qayerdan → qayerga
+1     qora    batareya − → pastki − shina (30-ustun)
+2     qizil   batareya + → pastki + shina (30-ustun)
+3     qizil   pastki + shina (16-ustun) → a16
+4     qora    a11 → pastki − shina (11-ustun)
+
+Hisob (Om qonuni):
+  R = (9 V − 2 V) / 0.020 A = 350 Ω  →  kattaroq standart qiymat: 470 Ω
+  Tok: (9 − 2) / 470 ≈ 0.015 A = 15 mA
+
+Tekshirish: Start Simulation → LED yonadi, ogohlantirish belgisi yoʻq.
+Tajriba: rezistorni 100 Ω qiling – nima boʻladi? Keyin yana 470 Ω qaytaring.

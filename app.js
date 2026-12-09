@@ -105,7 +105,7 @@
     app().innerHTML = `
       <section class="hero" ${CO.hero ? `style="background:${esc(CO.hero)}"` : ""}>
         <svg class="hero-deco" viewBox="0 0 100 100"><rect x="0" y="0" width="46" height="46" rx="9" fill="#fff"/><rect x="54" y="0" width="46" height="46" rx="9" fill="#fff"/><rect x="0" y="54" width="46" height="46" rx="9" fill="#fff"/><rect x="54" y="54" width="46" height="46" rx="9" fill="#fff"/></svg>
-        ${SS.courses.length > 1 ? `<a class="course-switch" href="#/courses">📚 ${L("Kurslar", "Courses")}: ${SS.courses.map(c => c.id === CO.id ? `<b>${esc(c.title)}</b>` : esc(c.title)).join(" · ")} ⇄</a>` : ""}
+        ${SS.courses.length > 1 ? `<a class="course-switch" href="#/courses">📚 ${L(`${SS.courses.length} ta kurs`, `${SS.courses.length} courses`)} · ${L("boshqa kursni tanlash", "choose another course")} ⇄</a>` : ""}
         <div class="small" style="letter-spacing:.12em;opacity:.75;font-weight:600">SOFTWARE SQUAD · ${esc(C.title.toUpperCase())}</div>
         <h1>${esc(L(CO.titleUz || C.title, CO.titleEn))}</h1>
         <p>${esc(L(CO.blurbUz || "", CO.blurbEn))}</p>

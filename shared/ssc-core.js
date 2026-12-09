@@ -49,6 +49,10 @@
     cp:      { name: "CapCut",         letter: "Cp", uz: "CapCut" },
     cpm:     { name: "CapCut (mobil)", letter: "Cp", uz: "CapCut mobil" },
     smm:     { name: "SMM: Canva + CapCut", letter: "S", uz: "Integratsiya" },
+    wk:      { name: "Wokwi",              letter: "Wk", uz: "Wokwi" },
+    tc:      { name: "Tinkercad 3D",       letter: "3D", uz: "Tinkercad 3D" },
+    tcc:     { name: "Tinkercad Circuits", letter: "Tc", uz: "Tinkercad Circuits" },
+    robo:    { name: "Robot: Wokwi + Tinkercad", letter: "R", uz: "Integratsiya" },
   };
   SS.lesson = n => C.lessons.find(l => l.n === +n);
   SS.week = w => C.weeks.find(x => x.week === +w);
@@ -183,7 +187,7 @@
     { id: "review",  ico: "🧠", uz: "Xotira",         en: "Memory",     d: "Takrorlashda 50 ta javob",       test: s => (s.reviewCount || 0) >= 50 },
   ];
   // one "master" badge per app, from the weeks of the loaded course
-  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨", "1c": "🧾", fg: "🎨", fj: "🗂️", cv: "🖌️", cp: "✂️" };
+  const APP_ICO = { word: "📝", excel: "📊", ppt: "🎞️", outlook: "📧", teams: "💬", ps: "🖼️", ai: "✒️", pr: "🎬", ae: "✨", "1c": "🧾", fg: "🎨", fj: "🗂️", cv: "🖌️", cp: "✂️", wk: "🤖", tc: "🧊", tcc: "🔌" };
   // apps that count toward another app's badge (CapCut mobile → CapCut); a course can add more with "alias"
   const ALIAS = Object.assign({ cpm: "cp" }, C.alias || {});
   const byApp = {};

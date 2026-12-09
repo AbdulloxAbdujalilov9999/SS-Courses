@@ -75,6 +75,20 @@ window.SSC_COURSES = [
     color: "#7D2AE8",
     hero: "linear-gradient(135deg,#00C4CC 0%,#7D2AE8 55%,#111111 100%)",
   },
+  {
+    id: "robotics",
+    data: "data/robotics/course.js",
+    base: "data/robotics/",
+    files: "materials-robotics/",
+    title: "Robototexnika: Python, 3D va Elektronika",
+    titleUz: "Robototexnika: Python, 3D va elektronika",
+    titleEn: "Robotics: Python, 3D and electronics",
+    blurbUz: "12 hafta, 36 dars: Wokwi’da MicroPython bilan sensor, motor va robotlar, Tinkercad’da 3D model va elektr sxemalar. Hammasi brauzerda, qurilma shart emas. Har bir qadam rasm bilan.",
+    blurbEn: "12 weeks, 36 lessons: sensors, motors and robots with MicroPython in Wokwi, 3D models and circuits in Tinkercad. All in the browser, no hardware needed. Every step shown with screenshots.",
+    apps: ["wk", "tc", "tcc", "robo"],
+    color: "#00979D",
+    hero: "linear-gradient(135deg,#00979D 0%,#1F6FEB 55%,#0B1030 100%)",
+  },
 ];
 (function(){
   var list = window.SSC_COURSES, id = null;

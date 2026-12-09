@@ -1,0 +1,38 @@
+HAQIQIY PLATAGA OʻTISH REJASI – 36-dars
+Ism: ______________________   Loyiha: ______________________   Sana: __________
+
+1. QISMLAR (Wokwi’dagi qism oʻrniga haqiqiy qism)
+   Wokwi’da              | Haqiqiy qism              | Kuchlanish | Quvvat qayerdan | Ulanish
+   ESP32 platasi         | ESP32 DevKitC + USB kabel | 3.3 V      | USB, 5 V        | –
+   Potensiometr (34)     |                           |            |                 |
+   Koʻk LED – nasos (26) |                           |            |                 |
+   Servo – deraza (13)   |                           |            |                 |
+   Sariq LED – fan (2)   |                           |            |                 |
+   DHT22 (14)            |                           |            |                 |
+   OLED (22, 21)         |                           |            |                 |
+
+2. QUVVAT (bajarilganini belgilang)
+   [ ] ESP32 va sensorlar – USB dan (kompyuter yoki power bank)
+   [ ] Servo, nasos va fan – alohida 5 V manbadan
+   [ ] Hamma manbalarning GND’i ESP32 ning GND’iga ulangan (umumiy GND)
+   [ ] ESP32 ning hech bir piniga 5 V signal kelmaydi (boʻlgich yoki daraja moslagich)
+
+3. XAVFSIZLIK (bajarilganini belgilang)
+   [ ] Simni ulash yoki almashtirishdan oldin quvvatni uzaman
+   [ ] + va − ni hech qachon toʻgʻridan-toʻgʻri ulamayman
+   [ ] Li-ion batareyani urmayman, teshmayman; faqat mos zaryadlovchi bilan zaryadlayman
+   [ ] Kavsharlagich doim tagligida, koʻzoynak taqaman, xona shamollatiladi
+   [ ] Suv idishi va nasos pastda, elektronika qutisi yuqorida
+   [ ] 220 V ga faqat kattalar bilan; rozetkaga faqat tayyor 5 V adapter
+
+4. THONNY QADAMLARI (toʻgʻri tartibda 1 dan 5 gacha raqamlang)
+   ( ) Upload to / – fayllarni plataga yuklash
+   ( ) Run → Configure interpreter... → MicroPython (ESP32) va port
+   ( ) main.py da Wi-Fi nomi va parolini yozish
+   ( ) Install or update MicroPython (esptool) → Install → Done!
+   ( ) Run (F5) bilan sinash, keyin quvvatni uzib-ulash
+
+5. TOPSHIRISH
+   [ ] 5–7 ta slayd, fayl nomi: _________________________________
+   [ ] Demo ssenariysi va Plan B yozilgan
+   [ ] 60–90 soniyalik video, fayl nomi: __________________________
