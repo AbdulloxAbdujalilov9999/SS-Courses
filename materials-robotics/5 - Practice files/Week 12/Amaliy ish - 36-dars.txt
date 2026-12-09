@@ -1,0 +1,44 @@
+TAQDIMOT REJASI – 36-dars
+Ism: ______________________   Loyiha: ______________________   Sana: __________
+
+1. MUAMMO (bitta gapda)
+   ________________________________________________________________________
+
+2. SLAYDLAR (6 ta, jami 3 daqiqa)
+   No | Sarlavha | 3 qator matn (koʻpi bilan)         | Rasm                 | Vaqt
+   1  | Muammo   |                                    |                      | 20 s
+   2  | Yechim   |                                    |                      | 20 s
+   3  | Qurilma  |                                    |                      | 30 s
+   4  | Dastur   |                                    |                      | 30 s
+   5  | Demo     |                                    |                      | 60 s
+   6  | Natija   |                                    |                      | 20 s
+      | Jami     |                                    |                      | 180 s
+
+3. DEMO SSENARIYSI (5-slayd, 60 s)
+   Lahza | Nima qilaman                 | Nima koʻrinadi                 | Vaqt
+   1     |                              |                                |
+   2     |                              |                                |
+   3     |                              |                                |
+   Demo oldidan:
+   [ ] Wokwi loyihasi ochiq, simulyatsiya ishlayapti
+   [ ] Brauzerda bahor/<ismingiz>/# obunasi bor
+   [ ] Boshlangʻich holat: 24 °C, tuproq 50 %
+   [ ] Sherik vaqtni sekundomerda oʻlchaydi
+   Plan B – 60 soniyalik zaxira video, fayl nomi: ___________________________
+
+4. SAVOL-JAVOB (5 ta savol, har biriga bir gap)
+   1) Savol: Haqiqiy qurilmada nima oʻzgaradi?
+      Javob: ______________________________________________________________
+   2) Savol: ______________________________________________________________
+      Javob: ______________________________________________________________
+   3) Savol: ______________________________________________________________
+      Javob: ______________________________________________________________
+   4) Savol: ______________________________________________________________
+      Javob: ______________________________________________________________
+   5) Savol: ______________________________________________________________
+      Javob: ______________________________________________________________
+
+5. MASHQ
+   1-mashq: ____ daqiqa ____ soniya      2-mashq: ____ daqiqa ____ soniya
+   Sherikning fikri – nima yaxshi: _____________________________________________
+   Sherikning fikri – nimani yaxshilash kerak: _________________________________

@@ -1,0 +1,11 @@
+7-dars: «Robot boshi» – oʻlchamlar jadvali (hammasi mm hisobida)
+
+Detal        Shakl      Eni x Boʻyi x Balandligi   Koʻtarish   Rang
+Bosh         Box        30 x 24 x 22               0           sariq
+Koʻz (2 ta)  Cylinder   8 x 8 x 2 (90° burilgan)   7           oq
+Ogʻiz        Box        14 x 1 x 3                 4           qora
+Antenna      Cylinder   3 x 3 x 10                 22          kulrang
+Shar         Sphere     7 x 7 x 7                  31          qizil
+Quloq (2 ta) Cylinder   8 x 8 x 2 (90° burilgan)   3           qizil
+
+Maslahat: koʻz va quloqni yasash uchun silindrni Shift bilan 90° ga buring.

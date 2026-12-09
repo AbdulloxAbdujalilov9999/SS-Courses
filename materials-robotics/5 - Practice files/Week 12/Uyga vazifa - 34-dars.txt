@@ -1,0 +1,45 @@
+LOYIHA REJASI: ______________________ (loyiha nomi)
+Muallif: ______________________   Jamoa: ______________   Sana: __________
+
+1. BRIF
+   Muammo: ______________________________________________________________
+   Foydalanuvchi: _______________________________________________________
+   Maqsad: ______________________________________________________________
+   Muvaffaqiyat mezoni (qanday bilamiz?): _______________________________
+   Muddat: ______________________________________________________________
+
+2. TALABLAR
+   MUST (albatta boʻladi – MVP):
+   1) ______________________________________
+   2) ______________________________________
+   3) ______________________________________
+   4) ______________________________________
+   5) ______________________________________
+   NICE TO HAVE (vaqt qolsa):
+   1) ______________________________________
+   2) ______________________________________
+
+3. QISMLAR ROʻYXATI (BOM)
+   No | Qism                | Wokwi’dagi nomi            | Soni | Vazifasi
+   1  | ESP32 platasi       | board-esp32-devkit-c-v4    | 1    | boshqaruvchi
+   2  |                     |                            |      |
+   3  |                     |                            |      |
+
+4. PIN JADVALI
+   Modul               | Signal → ESP32 | Quvvat     | Yer (GND)
+                       |                |            |
+
+5. ISH REJASI (2 hafta, 10 ish kuni)
+   Kun   | Ish
+   1     | Brif, talablar, BOM
+   2     |
+   ...   |
+   10    | Taqdimot va demo
+
+6. XAVFLAR VA CHORALAR
+   Xavf                            | Ehtimoli | Chora
+                                   |          |
+
+7. MODULLAR SINOVI
+   Modul      | Nima qildim                  | Kutilgan        | Haqiqiy | OK?
+              |                              |                 |         |

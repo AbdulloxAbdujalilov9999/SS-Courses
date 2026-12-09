@@ -1,0 +1,14 @@
+3-nazorat ishi: «Sensor koʻzli robot boshi»
+
+HC-SR04 ultratovush sensori:
+  plata: 45 x 20 mm, qalinligi «koʻzlari» bilan 15 mm
+  «koʻzlar»: diametri 16 mm, markazlari orasi 26 mm
+
+Talablar:
+  devor va tub: 2 mm
+  sensor oynalari: zazor bilan
+  orqada simlar uchun tirqish
+  old yuzada robot nomi (Text), tepada antenna
+  hammasi Group + Multicolor, Export -> .STL
+
+Dizayn nomi: Ism Familiya – Nazorat 3

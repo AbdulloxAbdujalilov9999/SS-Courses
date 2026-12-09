@@ -1,0 +1,29 @@
+11-dars: «Dimmer va ampermetr» – yigʻish va oʻlchash jadvali
+(Tinkercad’ga fayl yuklanmaydi: sxemani shu jadval boʻyicha yigʻing.)
+
+Detal              Qiymati                   Qayerga
+Breadboard Small   –                         ishchi maydon oʻrtasiga
+9V Battery         9 V                       platadan oʻngga, uchlari pastki − va + shinalarga (30-ustun)
+Resistor           470 Ω                     c12 – c16
+LED                Red                       anod (egilgan oyoq) e12, katod e11
+Potentiometer      10 kΩ                     Terminal 1 – e15, Wiper – e16, Terminal 2 – e17
+Multimeter         Mode: Amperage            platadan pastga
+
+Sim   Rang    Qayerdan → qayerga
+1     qora    batareya − → pastki − shina (30-ustun)
+2     qizil   batareya + → pastki + shina (30-ustun)
+3     qora    a11 → pastki − shina (11-ustun)
+4     qizil   pastki + shina (16-ustun) → multimetrning qizil (+) uchi
+5     qora    multimetrning qora (−) uchi → a17
+(4 va 5-simlarni multimetr atrofidan aylantirib oʻtkazing: ikki marta bosib, burilish nuqtalari qoʻshing.)
+
+Tok yoʻli: + shina → multimetr → a17 → Terminal 2 → Wiper → 16-ustun → 470 Ω → LED → − shina
+
+Oʻlchash jadvali (Start Simulation, dastakni buring):
+Dastak holati        Tok (mA)     LED
+bir chetda           ______       ______
+oʻrtada              ______       ______
+ikkinchi chetda      ______       ______
+
+Tekshirish: bir chetda ≈ 14.8 mA (eng yorqin), oʻrtada ≈ 1.3 mA, ikkinchi chetda ≈ 0.68 mA (eng xira).
+Tinkercad’dagi son biroz farq qilishi mumkin – muhimi, tok qanday oʻzgarishi.
